@@ -1,0 +1,12 @@
+func main() {
+    var string s = "hello";
+    print(s);
+    print("\n");
+    print_int(strlen(s));
+    print("\n");
+    print_int(strcmp("ab", "ab"));
+    print(" ");
+    print_int(strcmp("a", "b"));
+    print("\n");
+    return 0;
+}

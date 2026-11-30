@@ -1,0 +1,23 @@
+struct Point {
+    int x;
+    int y;
+}
+
+func make_pt(int a, int b) -> Point {
+    var Point p = {a, b};
+    return p;
+}
+
+func main() {
+    var Point p = make_pt(3, 4);
+    print_int(p.x);
+    print(" ");
+    print_int(p.y);
+    print("\n");
+    var Point s = make_pt(p.x + 1, p.y + 2);
+    print_int(s.x);
+    print(" ");
+    print_int(s.y);
+    print("\n");
+    return 0;
+}

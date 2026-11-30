@@ -1,0 +1,43 @@
+/* Rock-Paper-Scissors demo — fixed rounds (no stdin yet) */
+func int winner(int a, int b) {
+    /* 0 rock, 1 paper, 2 scissors; return 0 draw, 1 a wins, 2 b wins */
+    if (a == b) { return 0; }
+    if (a == 0 and b == 2) { return 1; }
+    if (a == 1 and b == 0) { return 1; }
+    if (a == 2 and b == 1) { return 1; }
+    return 2;
+}
+
+func void name(int m) {
+    if (m == 0) { print("rock"); }
+    if (m == 1) { print("paper"); }
+    if (m == 2) { print("scissors"); }
+}
+
+func main() {
+    var array int [6] you = {0, 1, 2, 0, 1, 2};
+    var array int [6] cpu = {2, 2, 1, 1, 0, 0};
+    var int score_you = 0;
+    var int score_cpu = 0;
+    var int r = 0;
+    print("=== RPS (rMox) ===\n");
+    while (r < 6) {
+        print("round ");
+        print_int(r + 1);
+        print(": you=");
+        name(you[r]);
+        print(" cpu=");
+        name(cpu[r]);
+        var int w = winner(you[r], cpu[r]);
+        if (w == 0) { print(" → draw\n"); }
+        if (w == 1) { print(" → you win\n"); score_you = score_you + 1; }
+        if (w == 2) { print(" → cpu wins\n"); score_cpu = score_cpu + 1; }
+        r = r + 1;
+    }
+    print("score ");
+    print_int(score_you);
+    print(":");
+    print_int(score_cpu);
+    print("\n");
+    return 0;
+}

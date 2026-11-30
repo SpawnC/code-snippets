@@ -1,0 +1,26 @@
+/* FizzBuzz 1..30 */
+func main() {
+    var int i = 1;
+    while (i <= 30) {
+        var int f3 = i % 3;
+        var int f5 = i % 5;
+        if (f3 == 0 and f5 == 0) {
+            print("FizzBuzz ");
+        } else {
+            if (f3 == 0) {
+                print("Fizz ");
+            } else {
+                if (f5 == 0) {
+                    print("Buzz ");
+                } else {
+                    print_int(i);
+                    print(" ");
+                }
+            }
+        }
+        if (i % 10 == 0) { print("\n"); }
+        i = i + 1;
+    }
+    print("\n");
+    return 0;
+}

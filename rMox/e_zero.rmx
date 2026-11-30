@@ -1,0 +1,6 @@
+func main() {
+    var int z = 0;
+    print_int(z);
+    print("\n");
+    return 0;
+}

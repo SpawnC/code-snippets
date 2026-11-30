@@ -1,0 +1,7 @@
+func main() {
+    var bool t = true;
+    var bool f = false;
+    if (t) { print("T\n"); }
+    if (f) { print("F\n"); }
+    return 0;
+}

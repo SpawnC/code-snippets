@@ -1,0 +1,9 @@
+func main() {
+    var int x = 2;
+    if (x > 0) {
+        if (x < 5) {
+            print("mid\n");
+        }
+    }
+    return 0;
+}

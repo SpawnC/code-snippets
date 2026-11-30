@@ -1,0 +1,14 @@
+enum Color {
+    Red,
+    Green = 10,
+    Blue
+}
+func main() {
+    print_int(Red);
+    print(" ");
+    print_int(Green);
+    print(" ");
+    print_int(Blue);
+    print("\n");
+    return 0;
+}

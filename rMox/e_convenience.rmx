@@ -1,0 +1,18 @@
+func main() {
+    print_int(abs(0 - 7));
+    print(" ");
+    print_int(min(3, 9));
+    print(" ");
+    print_int(max(3, 9));
+    print("\n");
+    print_char(65);
+    print_char(10);
+    var int x = 2;
+    switch (x) {
+        case 1, 2, 3:
+            print("small\n");
+        default:
+            print("big\n");
+    }
+    return 0;
+}

@@ -1,0 +1,9 @@
+// Module with export visibility
+
+export func int public_add(int a, int b) {
+    return a + b;
+}
+
+func int secret_mul(int a, int b) {
+    return a * b;
+}

@@ -1,0 +1,11 @@
+// Multi-file import (Book)
+
+import "lib_util.rmx";
+
+func main() {
+    print_int(double_it(21));
+    print("\n");
+    print_int(triple_it(7));
+    print("\n");
+    return 0;
+}

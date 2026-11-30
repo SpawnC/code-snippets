@@ -1,0 +1,15 @@
+// Function-like #override macros (Book)
+
+#override SQR(x) (x)*(x)
+#override DOUBLE(x) (x)+(x)
+#override MAX 100
+
+func main() {
+    print_int(SQR(5));
+    print(" ");
+    print_int(DOUBLE(7));
+    print(" ");
+    print_int(MAX);
+    print("\n");
+    return 0;
+}

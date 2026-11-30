@@ -1,0 +1,8 @@
+import "lib_export.rmx";
+
+func main() {
+    print_int(public_add(3, 4));
+    print("\n");
+    // secret_mul is private — must not resolve if exports exist
+    return 0;
+}

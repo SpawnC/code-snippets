@@ -1,0 +1,15 @@
+// Рекурсивный Fibonacci
+func int fib(int n) {
+    if (n <= 1) {
+        return n;
+    }
+    return fib(n - 1) + fib(n - 2);
+}
+
+func main() {
+    for (var int i = 0; i < 10; i++) {
+        print_int(fib(i));
+        print("\n");
+    }
+    return 0;
+}

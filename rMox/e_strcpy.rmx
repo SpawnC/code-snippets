@@ -1,0 +1,12 @@
+func main() {
+    var ptr[int] buf = strbuf();
+    strcpy(buf, "hi");
+    print(buf);
+    print("\n");
+    strcat(buf, "!");
+    print(buf);
+    print("\n");
+    print_int(strlen(buf));
+    print("\n");
+    return 0;
+}

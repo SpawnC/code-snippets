@@ -1,0 +1,5 @@
+func main() {
+    var int p = null;
+    if (not p) { print("nullish\n"); }
+    return 0;
+}

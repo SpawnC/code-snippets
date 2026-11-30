@@ -1,0 +1,18 @@
+struct Point {
+    int x;
+    int y;
+}
+
+func main() {
+    var Point p = {10, 20};
+
+    print("x = ");
+    print_int(p.x);
+    print("\n");
+
+    print("y = ");
+    print_int(p.y);
+    print("\n");
+
+    return 0;
+}

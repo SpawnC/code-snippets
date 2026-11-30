@@ -1,0 +1,17 @@
+async func int work(int n) {
+    return n * 2;
+}
+
+func main() {
+    var int t = spawn work(21);
+    var int r = await t;
+    print_int(r);
+    print("\n");
+    var int t2 = spawn work(3);
+    var int t3 = spawn work(4);
+    print_int(await t2);
+    print(" ");
+    print_int(await t3);
+    print("\n");
+    return 0;
+}

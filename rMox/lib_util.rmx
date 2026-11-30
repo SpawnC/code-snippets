@@ -1,0 +1,9 @@
+// Library module imported by other files
+
+func int double_it(int n) {
+    return n + n;
+}
+
+func int triple_it(int n) {
+    return n + n + n;
+}

@@ -1,0 +1,33 @@
+// Quality for-in: literal range AND expression range
+
+func main() {
+    // 0..4
+    for (var int i in 5) {
+        print_int(i);
+        print(" ");
+    }
+    print("\n");
+
+    // expression bound
+    var int n = 3;
+    for (var int j in n) {
+        print_int(j);
+        print(" ");
+    }
+    print("\n");
+
+    // break/continue inside for-in
+    for (var int k in 10) {
+        if (k == 2) {
+            continue;
+        }
+        if (k == 5) {
+            break;
+        }
+        print_int(k);
+        print(" ");
+    }
+    print("\n");
+
+    return 0;
+}

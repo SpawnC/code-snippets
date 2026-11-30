@@ -1,0 +1,19 @@
+// rMox — стабильный эталонный пример
+// Должен компилироваться чисто и генерировать рабочий asm
+
+func main() {
+    print("Hello, rMox!\n");
+    print("Hardware performance with the soul of a script.\n");
+
+    var int x = 42;
+    print_int(x);
+    print("\n");
+
+    if (x > 10) {
+        print("x is greater than 10\n");
+    } else {
+        print("x is small\n");
+    }
+
+    return 0;
+}

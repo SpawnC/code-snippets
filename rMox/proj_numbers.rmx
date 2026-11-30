@@ -1,0 +1,59 @@
+/* Number tools: gcd, is_prime, sum 1..n */
+
+func int gcd(int a, int b) {
+    var int x = a;
+    var int y = b;
+    if (x < 0) { x = 0 - x; }
+    if (y < 0) { y = 0 - y; }
+    while (y != 0) {
+        var int t = x % y;
+        x = y;
+        y = t;
+    }
+    return x;
+}
+
+func int is_prime(int n) {
+    if (n < 2) { return 0; }
+    if (n == 2) { return 1; }
+    if (n % 2 == 0) { return 0; }
+    var int d = 3;
+    while (d * d <= n) {
+        if (n % d == 0) { return 0; }
+        d = d + 2;
+    }
+    return 1;
+}
+
+func int sum_to(int n) {
+    var int s = 0;
+    var int i = 1;
+    while (i <= n) {
+        s = s + i;
+        i = i + 1;
+    }
+    return s;
+}
+
+func main() {
+    print("gcd(48,18) = ");
+    print_int(gcd(48, 18));
+    print("\n");
+
+    print("primes < 40: ");
+    var int n = 2;
+    while (n < 40) {
+        if (is_prime(n) == 1) {
+            print_int(n);
+            print(" ");
+        }
+        n = n + 1;
+    }
+    print("\n");
+
+    print("sum 1..100 = ");
+    print_int(sum_to(100));
+    print("\n");
+
+    return 0;
+}

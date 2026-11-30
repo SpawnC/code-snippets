@@ -1,0 +1,10 @@
+func main() {
+    var int x = 5;
+    if (x == 5) { print("eq\n"); }
+    if (x != 0) { print("ne\n"); }
+    if (x < 10) { print("lt\n"); }
+    if (x <= 5) { print("le\n"); }
+    if (x > 1)  { print("gt\n"); }
+    if (x >= 5) { print("ge\n"); }
+    return 0;
+}

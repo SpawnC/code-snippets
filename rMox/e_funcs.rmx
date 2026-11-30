@@ -1,0 +1,9 @@
+func int add(int a, int b) { return a + b; }
+func int sq(int x) { return x * x; }
+func main() {
+    print_int(add(2, 3));
+    print(" ");
+    print_int(sq(6));
+    print("\n");
+    return 0;
+}

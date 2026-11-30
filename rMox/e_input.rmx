@@ -1,0 +1,8 @@
+func main() {
+    print("n=");
+    var int n = input_int();
+    print("got ");
+    print_int(n);
+    print("\n");
+    return 0;
+}

@@ -1,0 +1,30 @@
+/* Hi-Lo — classic number guess (stdin via input_int) */
+func main() {
+    var int secret = rand(100) + 1;
+    var int tries = 0;
+    print("Hi-Lo: guess 1..100\n");
+    while (1) {
+        print("? ");
+        var int g = input_int();
+        tries = tries + 1;
+        if (g < secret) {
+            print("too low\n");
+        } else {
+            if (g > secret) {
+                print("too high\n");
+            } else {
+                print("yes in ");
+                print_int(tries);
+                print(" tries\n");
+                return 0;
+            }
+        }
+        if (tries >= 10) {
+            print("out of tries, was ");
+            print_int(secret);
+            print("\n");
+            return 1;
+        }
+    }
+    return 0;
+}

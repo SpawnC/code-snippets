@@ -1,0 +1,9 @@
+func main() {
+    var int ok = 1;
+    if (ok) {
+        print("alive\n");
+        return 0;
+    }
+    throw "unreachable\n";
+    return 1;
+}

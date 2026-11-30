@@ -1,0 +1,14 @@
+func int outer(int n) {
+    var int s = 0;
+    var int i = 0;
+    while (i < n) {
+        s = s + i;
+        i++;
+    }
+    return s;
+}
+func main() {
+    print_int(outer(5));
+    print("\n");
+    return 0;
+}

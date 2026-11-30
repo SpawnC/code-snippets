@@ -1,0 +1,9 @@
+enum Color {
+    Red,
+    Green,
+    Blue
+}
+func main() {
+    print("enum ok\n");
+    return 0;
+}

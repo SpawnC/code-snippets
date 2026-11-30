@@ -1,0 +1,22 @@
+// Структуры и перечисления
+struct Point {
+    int x;
+    int y;
+}
+
+enum Color {
+    RED,
+    GREEN,
+    BLUE = 10
+}
+
+func main() {
+    var Point p = {10, 20};
+    var Color c = RED;
+
+    if (c == RED) {
+        print("It is red!\n");
+    }
+
+    return 0;
+}

@@ -1,0 +1,10 @@
+func main() {
+    var int i = 0;
+    while (i < 5) {
+        print_int(i);
+        print(" ");
+        i++;
+    }
+    print("\n");
+    return 0;
+}

@@ -1,0 +1,12 @@
+func int maybe(int x) { return x; }
+func main() {
+    var int a = maybe(0) or {
+        print("handled\n");
+    };
+    var int b = maybe(9) or {
+        print("nope\n");
+    };
+    print_int(b);
+    print("\n");
+    return 0;
+}

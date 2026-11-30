@@ -1,0 +1,9 @@
+#override LIMIT 4
+#override SQR(x) (x)*(x)
+func main() {
+    print_int(LIMIT);
+    print(" ");
+    print_int(SQR(6));
+    print("\n");
+    return 0;
+}

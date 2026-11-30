@@ -1,0 +1,10 @@
+func main() {
+    print("start\n");
+    {
+        defer print("inner defer\n");
+        print("inside\n");
+    }
+    defer print("outer defer\n");
+    print("before return\n");
+    return 0;
+}

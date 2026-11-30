@@ -1,0 +1,30 @@
+struct Point {
+    int x;
+    int y;
+}
+
+func int manhattan(Point a, Point b) {
+    var int dx = a.x - b.x;
+    var int dy = a.y - b.y;
+    if (dx < 0) { dx = 0 - dx; }
+    if (dy < 0) { dy = 0 - dy; }
+    return dx + dy;
+}
+
+func main() {
+    var Point p = {3, 4};
+    var Point q = {0, 0};
+    print("P=(");
+    print_int(p.x);
+    print(",");
+    print_int(p.y);
+    print(") manhattan=");
+    print_int(manhattan(p, q));
+    print("\n");
+    p.x = 10;
+    p.y = 1;
+    print("moved manhattan=");
+    print_int(manhattan(p, q));
+    print("\n");
+    return 0;
+}

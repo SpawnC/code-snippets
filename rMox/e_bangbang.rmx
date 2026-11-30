@@ -1,0 +1,7 @@
+func main() {
+    var int x = 42;
+    x!!;
+    print_int(x);
+    print("\n");
+    return 0;
+}

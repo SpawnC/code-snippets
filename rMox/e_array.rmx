@@ -1,0 +1,15 @@
+func main() {
+    var array int [5] a = {10, 20, 30, 40, 50};
+    print_int(a[0]);
+    print(" ");
+    print_int(a[2]);
+    print(" ");
+    a[1] = 99;
+    print_int(a[1]);
+    print("\n");
+
+    var int i = 3;
+    print_int(a[i]);
+    print("\n");
+    return 0;
+}
